@@ -1,0 +1,64 @@
+name: Watch PoE 2 1.0 Official JSON Releases
+
+on:
+  schedule:
+    # 每 10 分鐘執行一次（UTC 排程，GitHub Actions 雲端 24 小時運行）
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+    inputs:
+      force_test_discord:
+        description: '發送一則測試通知到 Discord（驗證 Webhook 是否正常）'
+        required: false
+        default: false
+        type: boolean
+      include_latest_non_1_0:
+        description: '除錯用：若尚未釋出 1.0，是否也抓取目前最新一版作為連線測試（預設關閉，僅盯 1.0）'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: watch-poe2-1-0-json
+  cancel-in-progress: false
+
+jobs:
+  check-poe2-json:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run PoE 2 1.0 JSON Watcher
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          FORCE_TEST_DISCORD: ${{ inputs.force_test_discord || 'false' }}
+          INCLUDE_LATEST_NON_1_0: ${{ inputs.include_latest_non_1_0 || 'false' }}
+        run: |
+          python scripts/watch_poe2_json.py
+
+      - name: Commit and push detected JSON files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add released_json/ state/last_seen.json
+          if git diff --cached --quiet; then
+            echo "No new 1.0 JSON changes to commit."
+            exit 0
+          fi
+          TIMESTAMP=$(date -u +"%Y-%m-%d %H:%M UTC")
+          git commit -m "chore(poe2-1.0): auto-sync official JSON (${TIMESTAMP})"
+          git push
