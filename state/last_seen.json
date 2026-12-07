@@ -1,6 +1,19 @@
 {
   "schema_version": 1,
-  "last_checked_utc": null,
-  "ggg_known_repos": [],
-  "artifacts": {}
+  "last_checked_utc": "2026-12-07T11:43:49Z",
+  "ggg_known_repos": [
+    "grindinggear/atlastree-export",
+    "grindinggear/laminas-console",
+    "grindinggear/laminas-log",
+    "grindinggear/php-jwt",
+    "grindinggear/poe2-skilltree-export",
+    "grindinggear/skilltree-export",
+    "grindinggear/xsolla-sdk-php"
+  ],
+  "artifacts": {
+    "ggg_default_commit::grindinggear/poe2-skilltree-export::main": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+    "pob_branch_tip::beta": "df551300d039b920fb5306e5d1aa77bf4a2a6afb",
+    "pob_branch_tip::dev": "97b8e1d340ec2a498ac15818885033a1c6370236",
+    "pob_branch_tip::master": "7d6f530cbdab20389ff8bc6ba97a37ac27f74e41"
+  }
 }
