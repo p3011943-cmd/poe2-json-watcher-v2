@@ -598,7 +598,7 @@ def send_discord_notification(events: list[dict[str, Any]], is_test: bool = Fals
                 "name": "下一步（一鍵隔離導入）",
                 "value": (
                     "回家或有空時，雙擊本地 **`sync_to_sandbox.bat`**，\n"
-                    "即可將最新檔案安全拉取到 `C:\\PoE_Strategy_Suite\\sandbox_pob2_1_0\\`（完全不影響正式版 PoB）。"
+                    "即可將最新檔案安全拉取到 `AI_PoB_Perfect\\sandbox_pob2_1_0\\`（完全不影響正式版 PoB）。"
                 ),
                 "inline": False,
             },

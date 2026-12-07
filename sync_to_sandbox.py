@@ -5,11 +5,11 @@ PoE 2 1.0 本地隔離同步腳本（Local Isolated Sandbox Sync）
 功能：
 1. 從 GitHub 拉取雲端監控倉庫最新的 `released_json/` 內容（`git pull --ff-only`）。
 2. 將偵測到的 PoE 2 1.0 JSON 檔案安全複製到隔離測試目錄：
-   `C:\\PoE_Strategy_Suite\\sandbox_pob2_1_0\\`
+   `AI_PoB_Perfect\\sandbox_pob2_1_0\\`（自動定位於本倉庫上層的 `sandbox_pob2_1_0`）
    - 完整原始備份：`incoming_json\\`
    - 自動就位目錄：`TreeData\\1_0\\`（若沙盒內含 `src\\TreeData\\` 亦同步就位）
 3. 內建硬性路徑防呆鎖（Hard Safety Guard）：
-   嚴禁寫入或修改任何正式版 PoB 主程式目錄、`Documents\\Path of Building*`、`AppData` 或 `LocalAppData`。
+   僅允許寫入 `sandbox*` 隔離資料夾，嚴禁寫入或修改任何正式版 PoB 主程式根目錄、正式 `TreeData/Data/Builds`、`Documents\\Path of Building*`、`AppData` 或 `LocalAppData`。
 """
 
 from __future__ import annotations
@@ -28,7 +28,7 @@ from typing import Any
 
 REPO_ROOT = Path(__file__).resolve().parent
 RELEASED_DIR = REPO_ROOT / "released_json"
-DEFAULT_SANDBOX = Path(r"C:\PoE_Strategy_Suite\sandbox_pob2_1_0")
+DEFAULT_SANDBOX = REPO_ROOT.parent / "sandbox_pob2_1_0"
 USER_AGENT = "PoE2-1.0-Sandbox-Sync/1.0"
 
 
@@ -72,10 +72,23 @@ def assert_safe_sandbox_path(sandbox: Path) -> Path:
         if val:
             forbidden_roots.append((label, Path(val)))
 
-    # 保護外層可能存在的正式版 PoB 目錄（例如 AI_PoB_Perfect）
-    parent_pob = REPO_ROOT.parent
-    if (parent_pob / "Path of Building.exe").exists():
-        forbidden_roots.append(("正式版 PoB 主程式目錄", parent_pob))
+    # 保護外層可能存在的正式版 PoB 目錄（例如 AI_PoB_Perfect）：
+    # 僅放行名稱以 sandbox 開頭的專屬隔離子目錄（例如 AI_PoB_Perfect\sandbox_pob2_1_0），
+    # 嚴禁寫入根目錄或任何正式版資料夾（Data / TreeData / Builds / Assets 等）
+    parent_pob = REPO_ROOT.parent.resolve()
+    if (parent_pob / "Path of Building.exe").exists() and _is_subpath(resolved, parent_pob):
+        rel_parts = resolved.relative_to(parent_pob).parts
+        if not rel_parts:
+            raise RuntimeError(
+                f"[SAFETY BLOCK] 嚴禁直接寫入正式版 PoB 主程式根目錄：{parent_pob}\n"
+                f"請使用專屬隔離沙盒目錄：{DEFAULT_SANDBOX}"
+            )
+        top_subdir = rel_parts[0].lower()
+        if not top_subdir.startswith("sandbox"):
+            raise RuntimeError(
+                f"[SAFETY BLOCK] 目標路徑位於正式版 PoB 受保護區域（{parent_pob / rel_parts[0]}）！\n"
+                f"在正式版 PoB 目錄下，僅允許寫入以 `sandbox` 開頭的隔離資料夾（例如：{DEFAULT_SANDBOX}）。"
+            )
 
     for label, bad_path in forbidden_roots:
         if _is_subpath(resolved, bad_path):
@@ -85,8 +98,8 @@ def assert_safe_sandbox_path(sandbox: Path) -> Path:
                 f"請務必使用隔離沙盒目錄：{DEFAULT_SANDBOX}"
             )
 
-    # 若目標路徑本身存在 Path of Building.exe 且不是 sandbox_pob2_1_0，也額外阻擋
-    if (resolved / "Path of Building.exe").exists() and "sandbox" not in str(resolved).lower():
+    # 若目標路徑本身存在 Path of Building.exe 且不是 sandbox 資料夾，也額外阻擋
+    if (resolved / "Path of Building.exe").exists() and "sandbox" not in resolved.name.lower():
         raise RuntimeError(
             f"[SAFETY BLOCK] 偵測到非沙盒正式版 Path of Building.exe，拒絕覆寫：{resolved}"
         )
@@ -94,13 +107,41 @@ def assert_safe_sandbox_path(sandbox: Path) -> Path:
     return resolved
 
 
+def find_git_executable() -> str | None:
+    """自動尋找 git 執行檔（優先使用 PATH，其次自動偵測 GitHub Desktop 內建 git）。"""
+    found = shutil.which("git")
+    if found:
+        return found
+
+    candidates: list[Path] = []
+    local_app = os.environ.get("LOCALAPPDATA")
+    if local_app:
+        gh_desktop = Path(local_app) / "GitHubDesktop"
+        if gh_desktop.exists():
+            candidates.extend(sorted(gh_desktop.glob("app-*/resources/app/git/cmd/git.exe"), reverse=True))
+        candidates.append(Path(local_app) / "Programs" / "Git" / "cmd" / "git.exe")
+
+    candidates.extend([
+        Path(r"C:\Program Files\Git\cmd\git.exe"),
+        Path(r"C:\Program Files (x86)\Git\cmd\git.exe"),
+    ])
+    for cand in candidates:
+        if cand.is_file():
+            return str(cand)
+    return None
+
+
 def git_pull_latest() -> tuple[bool, str]:
     if not (REPO_ROOT / ".git").exists():
         return False, "本資料夾尚未初始化 Git（尚未連上 GitHub 倉庫）。將略過 git pull，直接檢查本地 released_json/。"
 
+    git_exe = find_git_executable()
+    if not git_exe:
+        return False, "找不到 git 執行檔（PATH 與 GitHub Desktop 均未偵測到）。將略過 git pull，直接檢查本地 released_json/。"
+
     # 檢查是否有設定 remote origin
     rem = subprocess.run(
-        ["git", "remote"],
+        [git_exe, "remote"],
         cwd=str(REPO_ROOT),
         capture_output=True,
         text=True,
@@ -112,7 +153,7 @@ def git_pull_latest() -> tuple[bool, str]:
 
     print("[1/3] 正在從 GitHub 拉取最新雲端偵測結果 (git pull --ff-only)...")
     proc = subprocess.run(
-        ["git", "pull", "--ff-only"],
+        [git_exe, "pull", "--ff-only"],
         cwd=str(REPO_ROOT),
         capture_output=True,
         text=True,
