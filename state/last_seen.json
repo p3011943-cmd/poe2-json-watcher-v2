@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_checked_utc": "2026-12-08T11:22:27Z",
+  "last_checked_utc": "2026-12-08T22:33:35Z",
   "ggg_known_repos": [
     "grindinggear/atlastree-export",
     "grindinggear/laminas-console",
@@ -12,9 +12,9 @@
   ],
   "artifacts": {
     "ggg_default_commit::grindinggear/poe2-skilltree-export::main": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
-    "pob_branch_tip::beta": "df551300d039b920fb5306e5d1aa77bf4a2a6afb",
-    "pob_branch_tip::dev": "85a2b8dbe5b4cfe7b9cd13f5b0e7bf61b64f3326",
-    "pob_branch_tip::master": "7d6f530cbdab20389ff8bc6ba97a37ac27f74e41",
+    "pob_branch_tip::beta": "631eb78827749d94428c25d14b1b321478dac5c8",
+    "pob_branch_tip::dev": "21ac9e2b0a6bef4c2ff5bf0124a442c000b80bcc",
+    "pob_branch_tip::master": "21ac9e2b0a6bef4c2ff5bf0124a442c000b80bcc",
     "pob_branch_tip::release-0.24.0": "f97c134958d8d9b8288f8a2ccfe1087d5846e967"
   }
 }
