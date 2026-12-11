@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-11T03:53:57Z",
+  "updated_at_utc": "2026-12-11T20:31:25Z",
   "files": {
     "ggg_poe2-skilltree-export/1.0.0/assets/background-druid.json": {
       "source": "GGG Official Tag",
@@ -547,6 +547,45 @@
       "size_bytes": 5332408,
       "is_pointer": false,
       "updated_at_utc": "2026-12-11T03:53:57Z"
+    },
+    "pob_poe2/beta/src/TreeData/1_0/tree.lua": {
+      "source": "PoB-PoE2 (beta)",
+      "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "ref": "beta",
+      "remote_path": "src/TreeData/1_0/tree.lua",
+      "local_path": "released_json/pob_poe2/beta/src/TreeData/1_0/tree.lua",
+      "download_url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/beta/src/TreeData/1_0/tree.lua",
+      "remote_sha": "e017653445be7d95466cef59dd8651340ea35e58",
+      "sha256": "3017489c8093dc6be46ceaf4b7ee2b5140bc638721550c6b2f72e98f4893d6f0",
+      "size_bytes": 2800245,
+      "is_pointer": false,
+      "updated_at_utc": "2026-12-11T20:31:23Z"
+    },
+    "pob_poe2/dev/src/TreeData/1_0/tree.lua": {
+      "source": "PoB-PoE2 (dev)",
+      "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "ref": "dev",
+      "remote_path": "src/TreeData/1_0/tree.lua",
+      "local_path": "released_json/pob_poe2/dev/src/TreeData/1_0/tree.lua",
+      "download_url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/TreeData/1_0/tree.lua",
+      "remote_sha": "ab78fb54e10423b462c67423b957a4fdc9875aed",
+      "sha256": "19d00c267112af3d9ec8dc147ebab807611467a216b22be7483070c009c472bb",
+      "size_bytes": 2786418,
+      "is_pointer": false,
+      "updated_at_utc": "2026-12-11T20:31:23Z"
+    },
+    "pob_poe2/master/src/TreeData/1_0/tree.lua": {
+      "source": "PoB-PoE2 (master)",
+      "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "ref": "master",
+      "remote_path": "src/TreeData/1_0/tree.lua",
+      "local_path": "released_json/pob_poe2/master/src/TreeData/1_0/tree.lua",
+      "download_url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/master/src/TreeData/1_0/tree.lua",
+      "remote_sha": "e017653445be7d95466cef59dd8651340ea35e58",
+      "sha256": "3017489c8093dc6be46ceaf4b7ee2b5140bc638721550c6b2f72e98f4893d6f0",
+      "size_bytes": 2800245,
+      "is_pointer": false,
+      "updated_at_utc": "2026-12-11T20:31:24Z"
     }
   }
 }

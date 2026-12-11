@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_checked_utc": "2026-12-11T03:53:57Z",
+  "last_checked_utc": "2026-12-11T20:31:25Z",
   "ggg_known_repos": [
     "grindinggear/atlastree-export",
     "grindinggear/laminas-console",
@@ -12,9 +12,9 @@
   ],
   "artifacts": {
     "ggg_default_commit::grindinggear/poe2-skilltree-export::main": "73854d1d3484e99dac5a4f82f3b6e0ab9ee45c18",
-    "pob_branch_tip::beta": "631eb78827749d94428c25d14b1b321478dac5c8",
-    "pob_branch_tip::dev": "b2daddb68760058a2011ce7d49307ce256b8f713",
-    "pob_branch_tip::master": "21ac9e2b0a6bef4c2ff5bf0124a442c000b80bcc",
+    "pob_branch_tip::beta": "bdce84afd83e0f3d88dfa2f64c3bc3fca13c0c90",
+    "pob_branch_tip::dev": "591a6aab85ae331a808db0cce5ae8a8228100579",
+    "pob_branch_tip::master": "9a094f80853e72e5ca4a71530363dd5ea478dcb0",
     "pob_branch_tip::release-0.24.0": "f97c134958d8d9b8288f8a2ccfe1087d5846e967",
     "blob::grindinggear/poe2-skilltree-export::1.0.0::assets/background-druid.json": "a55cb4a4951ac6e86556686c36ef8c174413931e",
     "blob::grindinggear/poe2-skilltree-export::1.0.0::assets/background-duelist.json": "2211c24d3481ca3e386c7b26fcd2a33bf2228135",
@@ -57,6 +57,12 @@
     "blob::grindinggear/poe2-skilltree-export::main::assets/mastery-effect-disabled.json": "3ff0d64b2ec8c405fd5607fddea75df915796f05",
     "blob::grindinggear/poe2-skilltree-export::main::assets/skills-disabled.json": "360fced8bf448d80f4ec4a27a4d100457bd84458",
     "blob::grindinggear/poe2-skilltree-export::main::assets/skills.json": "ce294893f5d2384677f3c352fe0e1208e20ad6eb",
-    "blob::grindinggear/poe2-skilltree-export::main::data.json": "6f16e7be770d4de3afacd0962a3177099e817019"
+    "blob::grindinggear/poe2-skilltree-export::main::data.json": "6f16e7be770d4de3afacd0962a3177099e817019",
+    "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::beta::src/TreeData/1_0/tree.lua": "e017653445be7d95466cef59dd8651340ea35e58",
+    "pob_gameversions_1_0::beta": "61b2a4f2c081059d",
+    "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::dev::src/TreeData/1_0/tree.lua": "ab78fb54e10423b462c67423b957a4fdc9875aed",
+    "pob_gameversions_1_0::dev": "61b2a4f2c081059d",
+    "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::master::src/TreeData/1_0/tree.lua": "e017653445be7d95466cef59dd8651340ea35e58",
+    "pob_gameversions_1_0::master": "61b2a4f2c081059d"
   }
 }
