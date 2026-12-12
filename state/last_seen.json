@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_checked_utc": "2026-12-11T20:31:25Z",
+  "last_checked_utc": "2026-12-12T10:44:43Z",
   "ggg_known_repos": [
     "grindinggear/atlastree-export",
     "grindinggear/laminas-console",
@@ -13,7 +13,7 @@
   "artifacts": {
     "ggg_default_commit::grindinggear/poe2-skilltree-export::main": "73854d1d3484e99dac5a4f82f3b6e0ab9ee45c18",
     "pob_branch_tip::beta": "bdce84afd83e0f3d88dfa2f64c3bc3fca13c0c90",
-    "pob_branch_tip::dev": "591a6aab85ae331a808db0cce5ae8a8228100579",
+    "pob_branch_tip::dev": "76a451c47424c483ed5efb1e90d8ce1db524119a",
     "pob_branch_tip::master": "9a094f80853e72e5ca4a71530363dd5ea478dcb0",
     "pob_branch_tip::release-0.24.0": "f97c134958d8d9b8288f8a2ccfe1087d5846e967",
     "blob::grindinggear/poe2-skilltree-export::1.0.0::assets/background-druid.json": "a55cb4a4951ac6e86556686c36ef8c174413931e",
@@ -63,6 +63,9 @@
     "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::dev::src/TreeData/1_0/tree.lua": "ab78fb54e10423b462c67423b957a4fdc9875aed",
     "pob_gameversions_1_0::dev": "61b2a4f2c081059d",
     "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::master::src/TreeData/1_0/tree.lua": "e017653445be7d95466cef59dd8651340ea35e58",
-    "pob_gameversions_1_0::master": "61b2a4f2c081059d"
+    "pob_gameversions_1_0::master": "61b2a4f2c081059d",
+    "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::fix-ci-tests-84b::src/TreeData/1_0/tree.lua": "ab78fb54e10423b462c67423b957a4fdc9875aed",
+    "pob_gameversions_1_0::fix-ci-tests-84b": "61b2a4f2c081059d",
+    "pob_branch_tip::fix-ci-tests-84b": "d56de287ef79f83df8a592d414c5d54ca20e4a5c"
   }
 }
