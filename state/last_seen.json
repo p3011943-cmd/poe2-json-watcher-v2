@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_checked_utc": "2026-12-18T01:57:32Z",
+  "last_checked_utc": "2026-12-18T22:58:52Z",
   "ggg_known_repos": [
     "grindinggear/atlastree-export",
     "grindinggear/laminas-console",
@@ -13,7 +13,7 @@
   "artifacts": {
     "ggg_default_commit::grindinggear/poe2-skilltree-export::main": "73854d1d3484e99dac5a4f82f3b6e0ab9ee45c18",
     "pob_branch_tip::beta": "de13c028ede2aa5f22c4d5364ea6f10ad1f8cfe3",
-    "pob_branch_tip::dev": "18719539359dcfdc7a8121d88dbc6c2ca60ad816",
+    "pob_branch_tip::dev": "2e216b11fc941eb494bbd5ac59c4d72723766a0d",
     "pob_branch_tip::master": "3d6df1a6600976d50131baa5698e606f31e51db5",
     "pob_branch_tip::release-0.24.0": "f97c134958d8d9b8288f8a2ccfe1087d5846e967",
     "blob::grindinggear/poe2-skilltree-export::1.0.0::assets/background-druid.json": "a55cb4a4951ac6e86556686c36ef8c174413931e",
@@ -60,12 +60,13 @@
     "blob::grindinggear/poe2-skilltree-export::main::data.json": "6f16e7be770d4de3afacd0962a3177099e817019",
     "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::beta::src/TreeData/1_0/tree.lua": "2c4c1778727b01d2938fb8af369210d368759d5f",
     "pob_gameversions_1_0::beta": "61b2a4f2c081059d",
-    "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::dev::src/TreeData/1_0/tree.lua": "2c4c1778727b01d2938fb8af369210d368759d5f",
+    "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::dev::src/TreeData/1_0/tree.lua": "dd1d7a328229eaff329250630a3809f0e6d239c9",
     "pob_gameversions_1_0::dev": "61b2a4f2c081059d",
     "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::master::src/TreeData/1_0/tree.lua": "2c4c1778727b01d2938fb8af369210d368759d5f",
     "pob_gameversions_1_0::master": "61b2a4f2c081059d",
     "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::fix-ci-tests-84b::src/TreeData/1_0/tree.lua": "ab78fb54e10423b462c67423b957a4fdc9875aed",
     "pob_gameversions_1_0::fix-ci-tests-84b": "61b2a4f2c081059d",
-    "pob_branch_tip::fix-ci-tests-84b": "0af0c58152e72227939decc374415c619b36986c"
+    "pob_branch_tip::fix-ci-tests-84b": "0af0c58152e72227939decc374415c619b36986c",
+    "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::dev::src/TreeData/1_0/tree.json": "61c6f0233aaf7f37391fb70c5dfef5caf7bb3d73"
   }
 }
