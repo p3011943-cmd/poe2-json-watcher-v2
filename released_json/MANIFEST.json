@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-20T08:38:58Z",
+  "updated_at_utc": "2026-12-23T22:17:01Z",
   "files": {
     "ggg_poe2-skilltree-export/1.0.0/assets/background-druid.json": {
       "source": "GGG Official Tag",
@@ -425,11 +425,11 @@
       "remote_path": "assets/frame.json",
       "local_path": "released_json/ggg_poe2-skilltree-export/branch_main/assets/frame.json",
       "download_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/main/assets/frame.json",
-      "remote_sha": "e4792788b91fc3176444b0cc2caf5da00270702e",
-      "sha256": "3f1cab7ce7eb41ccbcdb7f136243e86a0eeedd1c4cebc80853e4edda7351c8f3",
-      "size_bytes": 8030,
+      "remote_sha": "6c67843d60513914c1a4d039e2511c06a9b73518",
+      "sha256": "2031e8d52c6c5e720076dc4bbdb46c21e5c7f5a47ca769b809277d6d1c5f619a",
+      "size_bytes": 6214,
       "is_pointer": false,
-      "updated_at_utc": "2026-12-11T03:53:55Z"
+      "updated_at_utc": "2026-12-23T22:17:01Z"
     },
     "ggg_poe2-skilltree-export/branch_main/assets/group-background.json": {
       "source": "GGG Official Default Branch",
@@ -516,11 +516,11 @@
       "remote_path": "assets/skills-disabled.json",
       "local_path": "released_json/ggg_poe2-skilltree-export/branch_main/assets/skills-disabled.json",
       "download_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/main/assets/skills-disabled.json",
-      "remote_sha": "360fced8bf448d80f4ec4a27a4d100457bd84458",
-      "sha256": "047cc3c2eaa1331232f726fed7dc06810fe24acd83f5fe5c07c3f4e2a691cd69",
-      "size_bytes": 193935,
+      "remote_sha": "6520b45a3da528fb500726823f5b8543e8a6b71a",
+      "sha256": "6a39516f7942f656ad453e7a4670f90bb8c93aa2c6b93fc4814a3405cc4d04a6",
+      "size_bytes": 193678,
       "is_pointer": false,
-      "updated_at_utc": "2026-12-11T03:53:56Z"
+      "updated_at_utc": "2026-12-23T22:17:01Z"
     },
     "ggg_poe2-skilltree-export/branch_main/assets/skills.json": {
       "source": "GGG Official Default Branch",
@@ -529,11 +529,11 @@
       "remote_path": "assets/skills.json",
       "local_path": "released_json/ggg_poe2-skilltree-export/branch_main/assets/skills.json",
       "download_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/main/assets/skills.json",
-      "remote_sha": "ce294893f5d2384677f3c352fe0e1208e20ad6eb",
-      "sha256": "2b574f280e3dbf6090392ea3e615e96524fd4f32e0893cd7354a58ab5b97e2ac",
-      "size_bytes": 192294,
+      "remote_sha": "65a7572e2a52892f2845e324f3731d0bb794a0d8",
+      "sha256": "e2f36f45afd12bcefa03d509383f036727411fea579a9f7c0eedde049e130f9c",
+      "size_bytes": 192039,
       "is_pointer": false,
-      "updated_at_utc": "2026-12-11T03:53:57Z"
+      "updated_at_utc": "2026-12-23T22:17:01Z"
     },
     "ggg_poe2-skilltree-export/branch_main/data.json": {
       "source": "GGG Official Default Branch",
@@ -542,11 +542,11 @@
       "remote_path": "data.json",
       "local_path": "released_json/ggg_poe2-skilltree-export/branch_main/data.json",
       "download_url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/main/data.json",
-      "remote_sha": "6f16e7be770d4de3afacd0962a3177099e817019",
-      "sha256": "765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966",
-      "size_bytes": 5332408,
+      "remote_sha": "9a58e4a3e7b6166a2d0a07706c6a8f3d3f4dfe78",
+      "sha256": "568b170cc9eccdefd9a83aef051d8e047eafca1badd6016e0e77e22a839e4e9b",
+      "size_bytes": 5366995,
       "is_pointer": false,
-      "updated_at_utc": "2026-12-11T03:53:57Z"
+      "updated_at_utc": "2026-12-23T22:17:01Z"
     },
     "pob_poe2/beta/src/TreeData/1_0/tree.lua": {
       "source": "PoB-PoE2 (beta)",
