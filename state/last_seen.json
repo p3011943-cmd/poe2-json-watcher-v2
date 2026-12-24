@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_checked_utc": "2026-12-23T22:17:01Z",
+  "last_checked_utc": "2026-12-24T09:30:07Z",
   "ggg_known_repos": [
     "grindinggear/atlastree-export",
     "grindinggear/laminas-console",
@@ -12,9 +12,9 @@
   ],
   "artifacts": {
     "ggg_default_commit::grindinggear/poe2-skilltree-export::main": "1a72b08b75823aae3110523a81f164a99511e7e7",
-    "pob_branch_tip::beta": "a1a6a37ed8379d4dac4d6072a95eb6b2f90f1b39",
-    "pob_branch_tip::dev": "253ac8a8f8c1025aadfff9aa19175c06a7dcfb76",
-    "pob_branch_tip::master": "fe64d19f40608af7595d4a737441c7651aa33e2f",
+    "pob_branch_tip::beta": "b9fa1301ff69ff83bf7bef94a23cb6a17408054d",
+    "pob_branch_tip::dev": "b949cfcb0de85effa68285cc86835b081a545258",
+    "pob_branch_tip::master": "e149e23ace8f0af29a50b385d0703c28b3b74701",
     "pob_branch_tip::release-0.24.0": "f97c134958d8d9b8288f8a2ccfe1087d5846e967",
     "blob::grindinggear/poe2-skilltree-export::1.0.0::assets/background-druid.json": "a55cb4a4951ac6e86556686c36ef8c174413931e",
     "blob::grindinggear/poe2-skilltree-export::1.0.0::assets/background-duelist.json": "2211c24d3481ca3e386c7b26fcd2a33bf2228135",
@@ -58,17 +58,17 @@
     "blob::grindinggear/poe2-skilltree-export::main::assets/skills-disabled.json": "6520b45a3da528fb500726823f5b8543e8a6b71a",
     "blob::grindinggear/poe2-skilltree-export::main::assets/skills.json": "65a7572e2a52892f2845e324f3731d0bb794a0d8",
     "blob::grindinggear/poe2-skilltree-export::main::data.json": "9a58e4a3e7b6166a2d0a07706c6a8f3d3f4dfe78",
-    "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::beta::src/TreeData/1_0/tree.lua": "e50950f17828a8bd6a00d17bfe6178d63a21912f",
+    "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::beta::src/TreeData/1_0/tree.lua": "5aff898673b34782779e371b71826e592a49751a",
     "pob_gameversions_1_0::beta": "61b2a4f2c081059d",
-    "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::dev::src/TreeData/1_0/tree.lua": "e50950f17828a8bd6a00d17bfe6178d63a21912f",
+    "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::dev::src/TreeData/1_0/tree.lua": "5aff898673b34782779e371b71826e592a49751a",
     "pob_gameversions_1_0::dev": "61b2a4f2c081059d",
-    "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::master::src/TreeData/1_0/tree.lua": "e50950f17828a8bd6a00d17bfe6178d63a21912f",
+    "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::master::src/TreeData/1_0/tree.lua": "5aff898673b34782779e371b71826e592a49751a",
     "pob_gameversions_1_0::master": "61b2a4f2c081059d",
     "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::fix-ci-tests-84b::src/TreeData/1_0/tree.lua": "ab78fb54e10423b462c67423b957a4fdc9875aed",
     "pob_gameversions_1_0::fix-ci-tests-84b": "61b2a4f2c081059d",
     "pob_branch_tip::fix-ci-tests-84b": "0af0c58152e72227939decc374415c619b36986c",
-    "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::dev::src/TreeData/1_0/tree.json": "fde753a0cb487c4811742ff3f97f758fbd9233b1",
-    "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::beta::src/TreeData/1_0/tree.json": "fde753a0cb487c4811742ff3f97f758fbd9233b1",
-    "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::master::src/TreeData/1_0/tree.json": "fde753a0cb487c4811742ff3f97f758fbd9233b1"
+    "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::dev::src/TreeData/1_0/tree.json": "df0bf4594b89c32623fe029da96a977a19662af8",
+    "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::beta::src/TreeData/1_0/tree.json": "df0bf4594b89c32623fe029da96a977a19662af8",
+    "blob::PathOfBuildingCommunity/PathOfBuilding-PoE2::master::src/TreeData/1_0/tree.json": "df0bf4594b89c32623fe029da96a977a19662af8"
   }
 }
